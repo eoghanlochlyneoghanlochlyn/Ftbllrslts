@@ -142053,11 +142053,8 @@
             "fullName": "Buba Sangaré",
             "teamColor": "#00662D"
           },
-          "assistStr": "assist by Germán Valera",
-          "assistProfileUrl": "/players/1102708/german-valera",
-          "assistPlayerId": 1102708,
-          "assistKey": "assist_by",
-          "assistInput": "Germán Valera"
+          "assistStr": null,
+          "assistProfileUrl": null
         }
       ],
       "observed_score": {
