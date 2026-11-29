@@ -147113,7 +147113,8 @@
       "finished_sent": false,
       "event_keys": [
         "react:08Goal966019undefinedtrue",
-        "react:069Goal540097undefinedfalse"
+        "react:069Goal540097undefinedfalse",
+        "react:080Goal1199959undefinedfalse"
       ],
       "goals": [
         {
@@ -147287,6 +147288,87 @@
             "assistKey": "assist_by",
             "assistInput": "Aleix García"
           }
+        },
+        {
+          "event_key": "react:080Goal1199959undefinedfalse",
+          "player_id": 1199959,
+          "player_name": "Equi Fernández",
+          "assist_player_id": null,
+          "assist_player_name": "",
+          "is_home": false,
+          "minute": "80",
+          "penalty": false,
+          "own_goal": false,
+          "cancelled": false,
+          "telegram_message_id": 5752,
+          "needs_update": false,
+          "event": {
+            "reactKey": "080Goal1199959undefinedfalse",
+            "timeStr": 80,
+            "type": "goal",
+            "time": 80,
+            "overloadTime": null,
+            "eventId": 0,
+            "player": {
+              "id": 1199959,
+              "name": "Equi Fernández",
+              "profileUrl": "/players/1199959/equi-fernandez"
+            },
+            "homeScore": 1,
+            "awayScore": 1,
+            "profileUrl": "/players/1199959/equi-fernandez",
+            "overloadTimeStr": false,
+            "isHome": false,
+            "ownGoal": null,
+            "goalDescription": null,
+            "goalDescriptionKey": null,
+            "suffix": null,
+            "suffixKey": null,
+            "isPenaltyShootoutEvent": false,
+            "nameStr": "Equi Fernández",
+            "firstName": "Equi",
+            "lastName": "Fernández",
+            "fullName": "Equi Fernández",
+            "playerId": 1199959,
+            "newScore": [
+              1,
+              2
+            ],
+            "penShootoutScore": null,
+            "shotmapEvent": {
+              "id": 3003607449,
+              "eventType": "Goal",
+              "teamId": 8178,
+              "playerId": 1199959,
+              "playerName": "Equi Fernández",
+              "x": 100.6379310348,
+              "y": 35.525000000000006,
+              "min": 80,
+              "minAdded": null,
+              "isBlocked": false,
+              "isOnTarget": false,
+              "blockedX": null,
+              "blockedY": null,
+              "goalCrossedY": null,
+              "goalCrossedZ": null,
+              "expectedGoals": 0.2253,
+              "expectedGoalsOnTarget": null,
+              "shotType": "Header",
+              "situation": "RegularPlay",
+              "period": "SecondHalf",
+              "isOwnGoal": false,
+              "onGoalShot": null,
+              "isSavedOffLine": false,
+              "isFromInsideBox": true,
+              "keeperId": 764018,
+              "firstName": "Equi",
+              "lastName": "Fernández",
+              "fullName": "Equi Fernández",
+              "teamColor": "#cf1e1e"
+            },
+            "assistStr": null,
+            "assistProfileUrl": null
+          }
         }
       ],
       "cancelled_goal_keys": [],
@@ -147438,11 +147520,78 @@
           "assistPlayerId": 642551,
           "assistKey": "assist_by",
           "assistInput": "Aleix García"
+        },
+        {
+          "reactKey": "080Goal1199959undefinedfalse",
+          "timeStr": 80,
+          "type": "goal",
+          "time": 80,
+          "overloadTime": null,
+          "eventId": 0,
+          "player": {
+            "id": 1199959,
+            "name": "Equi Fernández",
+            "profileUrl": "/players/1199959/equi-fernandez"
+          },
+          "homeScore": 1,
+          "awayScore": 1,
+          "profileUrl": "/players/1199959/equi-fernandez",
+          "overloadTimeStr": false,
+          "isHome": false,
+          "ownGoal": null,
+          "goalDescription": null,
+          "goalDescriptionKey": null,
+          "suffix": null,
+          "suffixKey": null,
+          "isPenaltyShootoutEvent": false,
+          "nameStr": "Equi Fernández",
+          "firstName": "Equi",
+          "lastName": "Fernández",
+          "fullName": "Equi Fernández",
+          "playerId": 1199959,
+          "newScore": [
+            1,
+            2
+          ],
+          "penShootoutScore": null,
+          "shotmapEvent": {
+            "id": 3003607449,
+            "eventType": "Goal",
+            "teamId": 8178,
+            "playerId": 1199959,
+            "playerName": "Equi Fernández",
+            "x": 100.6379310348,
+            "y": 35.525000000000006,
+            "min": 80,
+            "minAdded": null,
+            "isBlocked": false,
+            "isOnTarget": false,
+            "blockedX": null,
+            "blockedY": null,
+            "goalCrossedY": null,
+            "goalCrossedZ": null,
+            "expectedGoals": 0.2253,
+            "expectedGoalsOnTarget": null,
+            "shotType": "Header",
+            "situation": "RegularPlay",
+            "period": "SecondHalf",
+            "isOwnGoal": false,
+            "onGoalShot": null,
+            "isSavedOffLine": false,
+            "isFromInsideBox": true,
+            "keeperId": 764018,
+            "firstName": "Equi",
+            "lastName": "Fernández",
+            "fullName": "Equi Fernández",
+            "teamColor": "#cf1e1e"
+          },
+          "assistStr": null,
+          "assistProfileUrl": null
         }
       ],
       "observed_score": {
         "home": 1,
-        "away": 1
+        "away": 2
       }
     },
     "5749762": {
