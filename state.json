@@ -145051,7 +145051,8 @@
         "react:148073439Goal150565undefinedtrue",
         "react:1480755420Goal614834undefinedfalse",
         "react:1480822450Goal696679undefinedfalse",
-        "react:1480857283Goal696679undefinedfalse"
+        "react:1480857283Goal696679undefinedfalse",
+        "react:1480869590Goal696679undefinedfalse"
       ],
       "goals": [
         {
@@ -145538,6 +145539,94 @@
             "assistStr": null,
             "assistProfileUrl": null
           }
+        },
+        {
+          "event_key": "react:1480869590Goal696679undefinedfalse",
+          "player_id": 696679,
+          "player_name": "Raphinha",
+          "assist_player_id": 1467236,
+          "assist_player_name": "",
+          "is_home": false,
+          "minute": "90 + 1",
+          "penalty": false,
+          "own_goal": false,
+          "cancelled": false,
+          "telegram_message_id": 5734,
+          "needs_update": false,
+          "event": {
+            "reactKey": "1480869590Goal696679undefinedfalse",
+            "timeStr": "90 + 1",
+            "type": "goal",
+            "time": 90,
+            "overloadTime": 1,
+            "eventId": 14808695,
+            "player": {
+              "id": 696679,
+              "name": "Raphinha",
+              "profileUrl": "/players/696679/raphinha"
+            },
+            "homeScore": 1,
+            "awayScore": 4,
+            "profileUrl": "/players/696679/raphinha",
+            "overloadTimeStr": "+1",
+            "isHome": false,
+            "ownGoal": null,
+            "goalDescription": null,
+            "goalDescriptionKey": null,
+            "suffix": null,
+            "suffixKey": null,
+            "isPenaltyShootoutEvent": false,
+            "nameStr": "Raphinha",
+            "firstName": "",
+            "lastName": "Raphinha",
+            "fullName": "Raphinha",
+            "playerId": 696679,
+            "newScore": [
+              1,
+              5
+            ],
+            "penShootoutScore": null,
+            "shotmapEvent": {
+              "id": 3003454433,
+              "eventType": "Goal",
+              "teamId": 8634,
+              "playerId": 696679,
+              "playerName": "Raphinha",
+              "x": 98.535087719,
+              "y": 34.4575,
+              "min": 83,
+              "minAdded": null,
+              "isBlocked": false,
+              "isOnTarget": true,
+              "blockedX": null,
+              "blockedY": null,
+              "goalCrossedY": 35.9825,
+              "goalCrossedZ": 0.8925263114,
+              "expectedGoals": 0.4039369523525238,
+              "expectedGoalsOnTarget": 0.864888072013855,
+              "shotType": "RightFoot",
+              "situation": "RegularPlay",
+              "period": "SecondHalf",
+              "isOwnGoal": false,
+              "onGoalShot": {
+                "x": 0.47552910052910013,
+                "y": 0.2361180717989418,
+                "zoomRatio": 1
+              },
+              "isSavedOffLine": false,
+              "isFromInsideBox": true,
+              "keeperId": 1187702,
+              "firstName": "",
+              "lastName": "Raphinha",
+              "fullName": "Raphinha",
+              "teamColor": "#971e48"
+            },
+            "assistStr": "assist by Lamine Yamal",
+            "assistProfileUrl": "/players/1467236/lamine-yamal",
+            "assistPlayerId": 1467236,
+            "assistKey": "assist_by",
+            "assistInput": "Lamine Yamal"
+          }
         }
       ],
       "cancelled_goal_keys": [],
@@ -145942,11 +146031,85 @@
           },
           "assistStr": null,
           "assistProfileUrl": null
+        },
+        {
+          "reactKey": "1480869590Goal696679undefinedfalse",
+          "timeStr": "90 + 1",
+          "type": "goal",
+          "time": 90,
+          "overloadTime": 1,
+          "eventId": 14808695,
+          "player": {
+            "id": 696679,
+            "name": "Raphinha",
+            "profileUrl": "/players/696679/raphinha"
+          },
+          "homeScore": 1,
+          "awayScore": 4,
+          "profileUrl": "/players/696679/raphinha",
+          "overloadTimeStr": "+1",
+          "isHome": false,
+          "ownGoal": null,
+          "goalDescription": null,
+          "goalDescriptionKey": null,
+          "suffix": null,
+          "suffixKey": null,
+          "isPenaltyShootoutEvent": false,
+          "nameStr": "Raphinha",
+          "firstName": "",
+          "lastName": "Raphinha",
+          "fullName": "Raphinha",
+          "playerId": 696679,
+          "newScore": [
+            1,
+            5
+          ],
+          "penShootoutScore": null,
+          "shotmapEvent": {
+            "id": 3003454433,
+            "eventType": "Goal",
+            "teamId": 8634,
+            "playerId": 696679,
+            "playerName": "Raphinha",
+            "x": 98.535087719,
+            "y": 34.4575,
+            "min": 83,
+            "minAdded": null,
+            "isBlocked": false,
+            "isOnTarget": true,
+            "blockedX": null,
+            "blockedY": null,
+            "goalCrossedY": 35.9825,
+            "goalCrossedZ": 0.8925263114,
+            "expectedGoals": 0.4039369523525238,
+            "expectedGoalsOnTarget": 0.864888072013855,
+            "shotType": "RightFoot",
+            "situation": "RegularPlay",
+            "period": "SecondHalf",
+            "isOwnGoal": false,
+            "onGoalShot": {
+              "x": 0.47552910052910013,
+              "y": 0.2361180717989418,
+              "zoomRatio": 1
+            },
+            "isSavedOffLine": false,
+            "isFromInsideBox": true,
+            "keeperId": 1187702,
+            "firstName": "",
+            "lastName": "Raphinha",
+            "fullName": "Raphinha",
+            "teamColor": "#971e48"
+          },
+          "assistStr": "assist by Lamine Yamal",
+          "assistProfileUrl": "/players/1467236/lamine-yamal",
+          "assistPlayerId": 1467236,
+          "assistKey": "assist_by",
+          "assistInput": "Lamine Yamal"
         }
       ],
       "observed_score": {
         "home": 1,
-        "away": 4
+        "away": 5
       }
     },
     "5795525": {
