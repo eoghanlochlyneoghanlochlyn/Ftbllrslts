@@ -146124,7 +146124,8 @@
         "react:1480874641Goal0undefinedtrue",
         "react:1480874641Goal749736undefinedtrue",
         "react:1480874640Goal749736undefinedtrue",
-        "react:1480920748Goal1137705undefinedfalse"
+        "react:1480920748Goal1137705undefinedfalse",
+        "react:1480961784Goal942381undefinedtrue"
       ],
       "goals": [
         {
@@ -146521,6 +146522,56 @@
             "assistKey": "assist_by",
             "assistInput": "Ayyoub Bouaddi"
           }
+        },
+        {
+          "event_key": "react:1480961784Goal942381undefinedtrue",
+          "player_id": 942381,
+          "player_name": "Jurriën Timber",
+          "assist_player_id": null,
+          "assist_player_name": "",
+          "is_home": true,
+          "minute": "84",
+          "penalty": false,
+          "own_goal": false,
+          "cancelled": false,
+          "telegram_message_id": 5742,
+          "needs_update": false,
+          "event": {
+            "reactKey": "1480961784Goal942381undefinedtrue",
+            "timeStr": 84,
+            "type": "goal",
+            "time": 84,
+            "overloadTime": null,
+            "eventId": 14809617,
+            "player": {
+              "id": 942381,
+              "name": "Jurriën Timber",
+              "profileUrl": "/players/942381/jurrien-timber"
+            },
+            "homeScore": 1,
+            "awayScore": 2,
+            "profileUrl": "/players/942381/jurrien-timber",
+            "overloadTimeStr": false,
+            "isHome": true,
+            "ownGoal": null,
+            "goalDescription": null,
+            "goalDescriptionKey": null,
+            "suffix": null,
+            "suffixKey": null,
+            "isPenaltyShootoutEvent": false,
+            "nameStr": "Jurriën Timber",
+            "firstName": "Jurriën",
+            "lastName": "Timber",
+            "fullName": "Jurriën Timber",
+            "playerId": 942381,
+            "newScore": [
+              2,
+              2
+            ],
+            "penShootoutScore": null,
+            "assistStr": null,
+            "assistProfileUrl": null
+          }
         }
       ],
       "cancelled_goal_keys": [],
@@ -146853,10 +146904,46 @@
           "assistPlayerId": 1561552,
           "assistKey": "assist_by",
           "assistInput": "Ayyoub Bouaddi"
+        },
+        {
+          "reactKey": "1480961784Goal942381undefinedtrue",
+          "timeStr": 84,
+          "type": "goal",
+          "time": 84,
+          "overloadTime": null,
+          "eventId": 14809617,
+          "player": {
+            "id": 942381,
+            "name": "Jurriën Timber",
+            "profileUrl": "/players/942381/jurrien-timber"
+          },
+          "homeScore": 1,
+          "awayScore": 2,
+          "profileUrl": "/players/942381/jurrien-timber",
+          "overloadTimeStr": false,
+          "isHome": true,
+          "ownGoal": null,
+          "goalDescription": null,
+          "goalDescriptionKey": null,
+          "suffix": null,
+          "suffixKey": null,
+          "isPenaltyShootoutEvent": false,
+          "nameStr": "Jurriën Timber",
+          "firstName": "Jurriën",
+          "lastName": "Timber",
+          "fullName": "Jurriën Timber",
+          "playerId": 942381,
+          "newScore": [
+            2,
+            2
+          ],
+          "penShootoutScore": null,
+          "assistStr": null,
+          "assistProfileUrl": null
         }
       ],
       "observed_score": {
-        "home": 1,
+        "home": 2,
         "away": 2
       }
     },
