@@ -148081,8 +148081,8 @@
             "isOnTarget": true,
             "blockedX": null,
             "blockedY": null,
-            "goalCrossedY": 32.779999999999994,
-            "goalCrossedZ": 0.0834736838,
+            "goalCrossedY": 33.00875,
+            "goalCrossedZ": 0.0385263156,
             "expectedGoals": 0.2873377799987793,
             "expectedGoalsOnTarget": 0.44276687502861023,
             "shotType": "RightFoot",
@@ -148090,8 +148090,8 @@
             "period": "SecondHalf",
             "isOwnGoal": false,
             "onGoalShot": {
-              "x": 1.3227513227513243,
-              "y": 0.02208298513227513,
+              "x": 1.26223544973545,
+              "y": 0.010192146984126984,
               "zoomRatio": 1
             },
             "isSavedOffLine": false,
