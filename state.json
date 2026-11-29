@@ -144281,7 +144281,8 @@
       "finished_sent": false,
       "event_keys": [
         "react:148055015Goal846005undefinedfalse",
-        "react:1480559225Goal0undefinedtrue"
+        "react:1480559225Goal0undefinedtrue",
+        "react:1480559225Goal966018undefinedtrue"
       ],
       "goals": [
         {
@@ -144421,6 +144422,91 @@
             "assistStr": null,
             "assistProfileUrl": null
           }
+        },
+        {
+          "event_key": "react:1480559225Goal966018undefinedtrue",
+          "player_id": 966018,
+          "player_name": "Jeremie Frimpong",
+          "assist_player_id": null,
+          "assist_player_name": "",
+          "is_home": true,
+          "minute": "25",
+          "penalty": false,
+          "own_goal": true,
+          "cancelled": false,
+          "telegram_message_id": 5710,
+          "needs_update": false,
+          "event": {
+            "reactKey": "1480559225Goal966018undefinedtrue",
+            "timeStr": 25,
+            "type": "goal",
+            "time": 25,
+            "overloadTime": null,
+            "eventId": 14805592,
+            "player": {
+              "id": 966018,
+              "name": "Jeremie Frimpong",
+              "profileUrl": "/players/966018/jeremie-frimpong"
+            },
+            "homeScore": 0,
+            "awayScore": 1,
+            "profileUrl": "/players/966018/jeremie-frimpong",
+            "overloadTimeStr": false,
+            "isHome": true,
+            "ownGoal": true,
+            "goalDescription": "Own goal",
+            "goalDescriptionKey": "owngoal",
+            "suffix": "OG",
+            "suffixKey": "own_goal_short",
+            "isPenaltyShootoutEvent": false,
+            "nameStr": "Jeremie Frimpong",
+            "firstName": "Jeremie",
+            "lastName": "Frimpong",
+            "fullName": "Jeremie Frimpong",
+            "playerId": 966018,
+            "newScore": [
+              1,
+              1
+            ],
+            "penShootoutScore": null,
+            "shotmapEvent": {
+              "id": 3003137695,
+              "eventType": "Goal",
+              "teamId": 8650,
+              "playerId": 966018,
+              "playerName": "Jeremie Frimpong",
+              "x": 2.5603448274000002,
+              "y": 32.9325,
+              "min": 25,
+              "minAdded": null,
+              "isBlocked": false,
+              "isOnTarget": true,
+              "blockedX": null,
+              "blockedY": null,
+              "goalCrossedY": 36.51625,
+              "goalCrossedZ": 0.8539999958000001,
+              "expectedGoals": null,
+              "expectedGoalsOnTarget": null,
+              "shotType": "LeftFoot",
+              "situation": "SetPiece",
+              "period": "FirstHalf",
+              "isOwnGoal": true,
+              "onGoalShot": {
+                "x": 0.33432539682539697,
+                "y": 0.22592592481481483,
+                "zoomRatio": 1
+              },
+              "isSavedOffLine": false,
+              "isFromInsideBox": true,
+              "keeperId": 319784,
+              "firstName": "Jeremie",
+              "lastName": "Frimpong",
+              "fullName": "Jeremie Frimpong",
+              "teamColor": "#911712"
+            },
+            "assistStr": null,
+            "assistProfileUrl": null
+          }
         }
       ],
       "cancelled_goal_keys": [],
@@ -144532,6 +144618,77 @@
             1
           ],
           "penShootoutScore": null,
+          "assistStr": null,
+          "assistProfileUrl": null
+        },
+        {
+          "reactKey": "1480559225Goal966018undefinedtrue",
+          "timeStr": 25,
+          "type": "goal",
+          "time": 25,
+          "overloadTime": null,
+          "eventId": 14805592,
+          "player": {
+            "id": 966018,
+            "name": "Jeremie Frimpong",
+            "profileUrl": "/players/966018/jeremie-frimpong"
+          },
+          "homeScore": 0,
+          "awayScore": 1,
+          "profileUrl": "/players/966018/jeremie-frimpong",
+          "overloadTimeStr": false,
+          "isHome": true,
+          "ownGoal": true,
+          "goalDescription": "Own goal",
+          "goalDescriptionKey": "owngoal",
+          "suffix": "OG",
+          "suffixKey": "own_goal_short",
+          "isPenaltyShootoutEvent": false,
+          "nameStr": "Jeremie Frimpong",
+          "firstName": "Jeremie",
+          "lastName": "Frimpong",
+          "fullName": "Jeremie Frimpong",
+          "playerId": 966018,
+          "newScore": [
+            1,
+            1
+          ],
+          "penShootoutScore": null,
+          "shotmapEvent": {
+            "id": 3003137695,
+            "eventType": "Goal",
+            "teamId": 8650,
+            "playerId": 966018,
+            "playerName": "Jeremie Frimpong",
+            "x": 2.5603448274000002,
+            "y": 32.9325,
+            "min": 25,
+            "minAdded": null,
+            "isBlocked": false,
+            "isOnTarget": true,
+            "blockedX": null,
+            "blockedY": null,
+            "goalCrossedY": 36.51625,
+            "goalCrossedZ": 0.8539999958000001,
+            "expectedGoals": null,
+            "expectedGoalsOnTarget": null,
+            "shotType": "LeftFoot",
+            "situation": "SetPiece",
+            "period": "FirstHalf",
+            "isOwnGoal": true,
+            "onGoalShot": {
+              "x": 0.33432539682539697,
+              "y": 0.22592592481481483,
+              "zoomRatio": 1
+            },
+            "isSavedOffLine": false,
+            "isFromInsideBox": true,
+            "keeperId": 319784,
+            "firstName": "Jeremie",
+            "lastName": "Frimpong",
+            "fullName": "Jeremie Frimpong",
+            "teamColor": "#911712"
+          },
           "assistStr": null,
           "assistProfileUrl": null
         }
