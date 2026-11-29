@@ -147112,7 +147112,8 @@
       "finished": false,
       "finished_sent": false,
       "event_keys": [
-        "react:08Goal966019undefinedtrue"
+        "react:08Goal966019undefinedtrue",
+        "react:069Goal540097undefinedfalse"
       ],
       "goals": [
         {
@@ -147198,6 +147199,94 @@
             "assistKey": "assist_by",
             "assistInput": "Konstantinos Karetsas"
           }
+        },
+        {
+          "event_key": "react:069Goal540097undefinedfalse",
+          "player_id": 540097,
+          "player_name": "Patrik Schick",
+          "assist_player_id": 642551,
+          "assist_player_name": "",
+          "is_home": false,
+          "minute": "69",
+          "penalty": false,
+          "own_goal": false,
+          "cancelled": false,
+          "telegram_message_id": 5751,
+          "needs_update": false,
+          "event": {
+            "reactKey": "069Goal540097undefinedfalse",
+            "timeStr": 69,
+            "type": "goal",
+            "time": 69,
+            "overloadTime": null,
+            "eventId": 0,
+            "player": {
+              "id": 540097,
+              "name": "Patrik Schick",
+              "profileUrl": "/players/540097/patrik-schick"
+            },
+            "homeScore": 1,
+            "awayScore": 0,
+            "profileUrl": "/players/540097/patrik-schick",
+            "overloadTimeStr": false,
+            "isHome": false,
+            "ownGoal": null,
+            "goalDescription": null,
+            "goalDescriptionKey": null,
+            "suffix": null,
+            "suffixKey": null,
+            "isPenaltyShootoutEvent": false,
+            "nameStr": "Patrik Schick",
+            "firstName": "Patrik",
+            "lastName": "Schick",
+            "fullName": "Patrik Schick",
+            "playerId": 540097,
+            "newScore": [
+              1,
+              1
+            ],
+            "penShootoutScore": null,
+            "shotmapEvent": {
+              "id": 3003600237,
+              "eventType": "Goal",
+              "teamId": 8178,
+              "playerId": 540097,
+              "playerName": "Patrik Schick",
+              "x": 96.7017543851,
+              "y": 32.9325,
+              "min": 69,
+              "minAdded": null,
+              "isBlocked": false,
+              "isOnTarget": true,
+              "blockedX": null,
+              "blockedY": null,
+              "goalCrossedY": 37.2025,
+              "goalCrossedZ": 0.8925263114,
+              "expectedGoals": 0.073,
+              "expectedGoalsOnTarget": 0.3699,
+              "shotType": "Header",
+              "situation": "FromCorner",
+              "period": "SecondHalf",
+              "isOwnGoal": false,
+              "onGoalShot": {
+                "x": 0.15277777777777768,
+                "y": 0.2361180717989418,
+                "zoomRatio": 1
+              },
+              "isSavedOffLine": false,
+              "isFromInsideBox": true,
+              "keeperId": 764018,
+              "firstName": "Patrik",
+              "lastName": "Schick",
+              "fullName": "Patrik Schick",
+              "teamColor": "#cf1e1e"
+            },
+            "assistStr": "assist by Aleix García",
+            "assistProfileUrl": "/players/642551/aleix-garcia",
+            "assistPlayerId": 642551,
+            "assistKey": "assist_by",
+            "assistInput": "Aleix García"
+          }
         }
       ],
       "cancelled_goal_keys": [],
@@ -147275,11 +147364,85 @@
           "assistPlayerId": 1536436,
           "assistKey": "assist_by",
           "assistInput": "Konstantinos Karetsas"
+        },
+        {
+          "reactKey": "069Goal540097undefinedfalse",
+          "timeStr": 69,
+          "type": "goal",
+          "time": 69,
+          "overloadTime": null,
+          "eventId": 0,
+          "player": {
+            "id": 540097,
+            "name": "Patrik Schick",
+            "profileUrl": "/players/540097/patrik-schick"
+          },
+          "homeScore": 1,
+          "awayScore": 0,
+          "profileUrl": "/players/540097/patrik-schick",
+          "overloadTimeStr": false,
+          "isHome": false,
+          "ownGoal": null,
+          "goalDescription": null,
+          "goalDescriptionKey": null,
+          "suffix": null,
+          "suffixKey": null,
+          "isPenaltyShootoutEvent": false,
+          "nameStr": "Patrik Schick",
+          "firstName": "Patrik",
+          "lastName": "Schick",
+          "fullName": "Patrik Schick",
+          "playerId": 540097,
+          "newScore": [
+            1,
+            1
+          ],
+          "penShootoutScore": null,
+          "shotmapEvent": {
+            "id": 3003600237,
+            "eventType": "Goal",
+            "teamId": 8178,
+            "playerId": 540097,
+            "playerName": "Patrik Schick",
+            "x": 96.7017543851,
+            "y": 32.9325,
+            "min": 69,
+            "minAdded": null,
+            "isBlocked": false,
+            "isOnTarget": true,
+            "blockedX": null,
+            "blockedY": null,
+            "goalCrossedY": 37.2025,
+            "goalCrossedZ": 0.8925263114,
+            "expectedGoals": 0.073,
+            "expectedGoalsOnTarget": 0.3699,
+            "shotType": "Header",
+            "situation": "FromCorner",
+            "period": "SecondHalf",
+            "isOwnGoal": false,
+            "onGoalShot": {
+              "x": 0.15277777777777768,
+              "y": 0.2361180717989418,
+              "zoomRatio": 1
+            },
+            "isSavedOffLine": false,
+            "isFromInsideBox": true,
+            "keeperId": 764018,
+            "firstName": "Patrik",
+            "lastName": "Schick",
+            "fullName": "Patrik Schick",
+            "teamColor": "#cf1e1e"
+          },
+          "assistStr": "assist by Aleix García",
+          "assistProfileUrl": "/players/642551/aleix-garcia",
+          "assistPlayerId": 642551,
+          "assistKey": "assist_by",
+          "assistInput": "Aleix García"
         }
       ],
       "observed_score": {
         "home": 1,
-        "away": 0
+        "away": 1
       }
     },
     "5749762": {
