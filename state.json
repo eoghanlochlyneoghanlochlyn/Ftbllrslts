@@ -144703,8 +144703,8 @@
       "fallback_sent": false,
       "started": true,
       "half_time": false,
-      "finished": false,
-      "finished_sent": false,
+      "finished": true,
+      "finished_sent": true,
       "event_keys": [
         "react:1480641412Card277771undefinedtrue",
         "react:1480668935Goal493165undefinedfalse",
