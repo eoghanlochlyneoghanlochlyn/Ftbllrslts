@@ -147289,7 +147289,9 @@
       "half_time": false,
       "finished": false,
       "finished_sent": false,
-      "event_keys": [],
+      "event_keys": [
+        "react:148103965Card823825undefinedfalse"
+      ],
       "goals": [],
       "cancelled_goal_keys": [],
       "observed_goal_events": [],
