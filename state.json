@@ -147637,7 +147637,8 @@
       "finished_sent": false,
       "event_keys": [
         "react:148103965Card823825undefinedfalse",
-        "react:1481065645Goal1347574undefinedtrue"
+        "react:1481065645Goal1347574undefinedtrue",
+        "react:1481082864Goal873270undefinedtrue"
       ],
       "goals": [
         {
@@ -147720,6 +147721,87 @@
             "assistStr": null,
             "assistProfileUrl": null
           }
+        },
+        {
+          "event_key": "react:1481082864Goal873270undefinedtrue",
+          "player_id": 873270,
+          "player_name": "Anastasios Douvikas",
+          "assist_player_id": null,
+          "assist_player_name": "",
+          "is_home": true,
+          "minute": "64",
+          "penalty": false,
+          "own_goal": false,
+          "cancelled": false,
+          "telegram_message_id": 5756,
+          "needs_update": false,
+          "event": {
+            "reactKey": "1481082864Goal873270undefinedtrue",
+            "timeStr": 64,
+            "type": "goal",
+            "time": 64,
+            "overloadTime": null,
+            "eventId": 14810828,
+            "player": {
+              "id": 873270,
+              "name": "Anastasios Douvikas",
+              "profileUrl": "/players/873270/anastasios-douvikas"
+            },
+            "homeScore": 1,
+            "awayScore": 0,
+            "profileUrl": "/players/873270/anastasios-douvikas",
+            "overloadTimeStr": false,
+            "isHome": true,
+            "ownGoal": null,
+            "goalDescription": null,
+            "goalDescriptionKey": null,
+            "suffix": null,
+            "suffixKey": null,
+            "isPenaltyShootoutEvent": false,
+            "nameStr": "Anastasios Douvikas",
+            "firstName": "Anastasios",
+            "lastName": "Douvikas",
+            "fullName": "Anastasios Douvikas",
+            "playerId": 873270,
+            "newScore": [
+              2,
+              0
+            ],
+            "penShootoutScore": null,
+            "shotmapEvent": {
+              "id": 3003642441,
+              "eventType": "Goal",
+              "teamId": 10171,
+              "playerId": 873270,
+              "playerName": "Anastasios Douvikas",
+              "x": 99.59482758659999,
+              "y": 32.779999999999994,
+              "min": 63,
+              "minAdded": null,
+              "isBlocked": false,
+              "isOnTarget": false,
+              "blockedX": null,
+              "blockedY": null,
+              "goalCrossedY": null,
+              "goalCrossedZ": null,
+              "expectedGoals": 0.303,
+              "expectedGoalsOnTarget": null,
+              "shotType": "RightFoot",
+              "situation": "FromCorner",
+              "period": "SecondHalf",
+              "isOwnGoal": false,
+              "onGoalShot": null,
+              "isSavedOffLine": false,
+              "isFromInsideBox": true,
+              "keeperId": 538501,
+              "firstName": "Anastasios",
+              "lastName": "Douvikas",
+              "fullName": "Anastasios Douvikas",
+              "teamColor": "#005ea9"
+            },
+            "assistStr": null,
+            "assistProfileUrl": null
+          }
         }
       ],
       "cancelled_goal_keys": [],
@@ -147794,10 +147876,77 @@
           },
           "assistStr": null,
           "assistProfileUrl": null
+        },
+        {
+          "reactKey": "1481082864Goal873270undefinedtrue",
+          "timeStr": 64,
+          "type": "goal",
+          "time": 64,
+          "overloadTime": null,
+          "eventId": 14810828,
+          "player": {
+            "id": 873270,
+            "name": "Anastasios Douvikas",
+            "profileUrl": "/players/873270/anastasios-douvikas"
+          },
+          "homeScore": 1,
+          "awayScore": 0,
+          "profileUrl": "/players/873270/anastasios-douvikas",
+          "overloadTimeStr": false,
+          "isHome": true,
+          "ownGoal": null,
+          "goalDescription": null,
+          "goalDescriptionKey": null,
+          "suffix": null,
+          "suffixKey": null,
+          "isPenaltyShootoutEvent": false,
+          "nameStr": "Anastasios Douvikas",
+          "firstName": "Anastasios",
+          "lastName": "Douvikas",
+          "fullName": "Anastasios Douvikas",
+          "playerId": 873270,
+          "newScore": [
+            2,
+            0
+          ],
+          "penShootoutScore": null,
+          "shotmapEvent": {
+            "id": 3003642441,
+            "eventType": "Goal",
+            "teamId": 10171,
+            "playerId": 873270,
+            "playerName": "Anastasios Douvikas",
+            "x": 99.59482758659999,
+            "y": 32.779999999999994,
+            "min": 63,
+            "minAdded": null,
+            "isBlocked": false,
+            "isOnTarget": false,
+            "blockedX": null,
+            "blockedY": null,
+            "goalCrossedY": null,
+            "goalCrossedZ": null,
+            "expectedGoals": 0.303,
+            "expectedGoalsOnTarget": null,
+            "shotType": "RightFoot",
+            "situation": "FromCorner",
+            "period": "SecondHalf",
+            "isOwnGoal": false,
+            "onGoalShot": null,
+            "isSavedOffLine": false,
+            "isFromInsideBox": true,
+            "keeperId": 538501,
+            "firstName": "Anastasios",
+            "lastName": "Douvikas",
+            "fullName": "Anastasios Douvikas",
+            "teamColor": "#005ea9"
+          },
+          "assistStr": null,
+          "assistProfileUrl": null
         }
       ],
       "observed_score": {
-        "home": 1,
+        "home": 2,
         "away": 0
       }
     }
