@@ -145048,7 +145048,8 @@
       "event_keys": [
         "react:148071992Goal0undefinedfalse",
         "react:148071992Goal1467236undefinedfalse",
-        "react:148073439Goal150565undefinedtrue"
+        "react:148073439Goal150565undefinedtrue",
+        "react:1480755420Goal614834undefinedfalse"
       ],
       "goals": [
         {
@@ -145274,6 +145275,87 @@
             "assistStr": null,
             "assistProfileUrl": null
           }
+        },
+        {
+          "event_key": "react:1480755420Goal614834undefinedfalse",
+          "player_id": 614834,
+          "player_name": "Dani Olmo",
+          "assist_player_id": null,
+          "assist_player_name": "",
+          "is_home": false,
+          "minute": "20",
+          "penalty": false,
+          "own_goal": false,
+          "cancelled": false,
+          "telegram_message_id": 5727,
+          "needs_update": false,
+          "event": {
+            "reactKey": "1480755420Goal614834undefinedfalse",
+            "timeStr": 20,
+            "type": "goal",
+            "time": 20,
+            "overloadTime": null,
+            "eventId": 14807554,
+            "player": {
+              "id": 614834,
+              "name": "Dani Olmo",
+              "profileUrl": "/players/614834/dani-olmo"
+            },
+            "homeScore": 1,
+            "awayScore": 1,
+            "profileUrl": "/players/614834/dani-olmo",
+            "overloadTimeStr": false,
+            "isHome": false,
+            "ownGoal": null,
+            "goalDescription": "Header",
+            "goalDescriptionKey": "header",
+            "suffix": null,
+            "suffixKey": null,
+            "isPenaltyShootoutEvent": false,
+            "nameStr": "Dani Olmo",
+            "firstName": "Dani",
+            "lastName": "Olmo",
+            "fullName": "Dani Olmo",
+            "playerId": 614834,
+            "newScore": [
+              1,
+              2
+            ],
+            "penShootoutScore": null,
+            "shotmapEvent": {
+              "id": 3003359823,
+              "eventType": "Goal",
+              "teamId": 8634,
+              "playerId": 614834,
+              "playerName": "Dani Olmo",
+              "x": 97.4736842099,
+              "y": 34.915000000000006,
+              "min": 20,
+              "minAdded": null,
+              "isBlocked": false,
+              "isOnTarget": false,
+              "blockedX": null,
+              "blockedY": null,
+              "goalCrossedY": null,
+              "goalCrossedZ": null,
+              "expectedGoals": 0.0878,
+              "expectedGoalsOnTarget": null,
+              "shotType": "Header",
+              "situation": "RegularPlay",
+              "period": "FirstHalf",
+              "isOwnGoal": false,
+              "onGoalShot": null,
+              "isSavedOffLine": false,
+              "isFromInsideBox": true,
+              "keeperId": 1187702,
+              "firstName": "Dani",
+              "lastName": "Olmo",
+              "fullName": "Dani Olmo",
+              "teamColor": "#971e48"
+            },
+            "assistStr": null,
+            "assistProfileUrl": null
+          }
         }
       ],
       "cancelled_goal_keys": [],
@@ -145459,11 +145541,78 @@
           },
           "assistStr": null,
           "assistProfileUrl": null
+        },
+        {
+          "reactKey": "1480755420Goal614834undefinedfalse",
+          "timeStr": 20,
+          "type": "goal",
+          "time": 20,
+          "overloadTime": null,
+          "eventId": 14807554,
+          "player": {
+            "id": 614834,
+            "name": "Dani Olmo",
+            "profileUrl": "/players/614834/dani-olmo"
+          },
+          "homeScore": 1,
+          "awayScore": 1,
+          "profileUrl": "/players/614834/dani-olmo",
+          "overloadTimeStr": false,
+          "isHome": false,
+          "ownGoal": null,
+          "goalDescription": "Header",
+          "goalDescriptionKey": "header",
+          "suffix": null,
+          "suffixKey": null,
+          "isPenaltyShootoutEvent": false,
+          "nameStr": "Dani Olmo",
+          "firstName": "Dani",
+          "lastName": "Olmo",
+          "fullName": "Dani Olmo",
+          "playerId": 614834,
+          "newScore": [
+            1,
+            2
+          ],
+          "penShootoutScore": null,
+          "shotmapEvent": {
+            "id": 3003359823,
+            "eventType": "Goal",
+            "teamId": 8634,
+            "playerId": 614834,
+            "playerName": "Dani Olmo",
+            "x": 97.4736842099,
+            "y": 34.915000000000006,
+            "min": 20,
+            "minAdded": null,
+            "isBlocked": false,
+            "isOnTarget": false,
+            "blockedX": null,
+            "blockedY": null,
+            "goalCrossedY": null,
+            "goalCrossedZ": null,
+            "expectedGoals": 0.0878,
+            "expectedGoalsOnTarget": null,
+            "shotType": "Header",
+            "situation": "RegularPlay",
+            "period": "FirstHalf",
+            "isOwnGoal": false,
+            "onGoalShot": null,
+            "isSavedOffLine": false,
+            "isFromInsideBox": true,
+            "keeperId": 1187702,
+            "firstName": "Dani",
+            "lastName": "Olmo",
+            "fullName": "Dani Olmo",
+            "teamColor": "#971e48"
+          },
+          "assistStr": null,
+          "assistProfileUrl": null
         }
       ],
       "observed_score": {
         "home": 1,
-        "away": 1
+        "away": 2
       }
     },
     "5795525": {
