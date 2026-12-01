@@ -148552,7 +148552,8 @@
         "react:1481536667Goal0undefinedtrue",
         "react:1481536667Goal658554undefinedtrue",
         "react:1481564282Goal1473580undefinedtrue",
-        "react:1481577390Goal1473580undefinedtrue"
+        "react:1481577390Goal1473580undefinedtrue",
+        "react:1481536667Goal1286183undefinedtrue"
       ],
       "goals": [
         {
@@ -149211,6 +149212,59 @@
             "assistKey": "assist_by",
             "assistInput": "Nathaniel Brown"
           }
+        },
+        {
+          "event_key": "react:1481536667Goal1286183undefinedtrue",
+          "player_id": 1286183,
+          "player_name": "Tom Bischof",
+          "assist_player_id": 1737700,
+          "assist_player_name": "",
+          "is_home": true,
+          "minute": "67",
+          "penalty": false,
+          "own_goal": false,
+          "cancelled": false,
+          "telegram_message_id": 5806,
+          "needs_update": false,
+          "event": {
+            "reactKey": "1481536667Goal1286183undefinedtrue",
+            "timeStr": 67,
+            "type": "goal",
+            "time": 67,
+            "overloadTime": null,
+            "eventId": 14815366,
+            "player": {
+              "id": 1286183,
+              "name": "Tom Bischof",
+              "profileUrl": "/players/1286183/tom-bischof"
+            },
+            "homeScore": 3,
+            "awayScore": 1,
+            "profileUrl": "/players/1286183/tom-bischof",
+            "overloadTimeStr": false,
+            "isHome": true,
+            "ownGoal": null,
+            "goalDescription": null,
+            "goalDescriptionKey": null,
+            "suffix": null,
+            "suffixKey": null,
+            "isPenaltyShootoutEvent": false,
+            "nameStr": "Tom Bischof",
+            "firstName": "Tom",
+            "lastName": "Bischof",
+            "fullName": "Tom Bischof",
+            "playerId": 1286183,
+            "newScore": [
+              4,
+              1
+            ],
+            "penShootoutScore": null,
+            "assistStr": "assist by Lennart Karl",
+            "assistProfileUrl": "/players/1737700/lennart-karl",
+            "assistPlayerId": 1737700,
+            "assistKey": "assist_by",
+            "assistInput": "Lennart Karl"
+          }
         }
       ],
       "cancelled_goal_keys": [],
@@ -149762,6 +149816,45 @@
           "assistPlayerId": 1395447,
           "assistKey": "assist_by",
           "assistInput": "Nathaniel Brown"
+        },
+        {
+          "reactKey": "1481536667Goal1286183undefinedtrue",
+          "timeStr": 67,
+          "type": "goal",
+          "time": 67,
+          "overloadTime": null,
+          "eventId": 14815366,
+          "player": {
+            "id": 1286183,
+            "name": "Tom Bischof",
+            "profileUrl": "/players/1286183/tom-bischof"
+          },
+          "homeScore": 3,
+          "awayScore": 1,
+          "profileUrl": "/players/1286183/tom-bischof",
+          "overloadTimeStr": false,
+          "isHome": true,
+          "ownGoal": null,
+          "goalDescription": null,
+          "goalDescriptionKey": null,
+          "suffix": null,
+          "suffixKey": null,
+          "isPenaltyShootoutEvent": false,
+          "nameStr": "Tom Bischof",
+          "firstName": "Tom",
+          "lastName": "Bischof",
+          "fullName": "Tom Bischof",
+          "playerId": 1286183,
+          "newScore": [
+            4,
+            1
+          ],
+          "penShootoutScore": null,
+          "assistStr": "assist by Lennart Karl",
+          "assistProfileUrl": "/players/1737700/lennart-karl",
+          "assistPlayerId": 1737700,
+          "assistKey": "assist_by",
+          "assistInput": "Lennart Karl"
         }
       ],
       "observed_score": {
