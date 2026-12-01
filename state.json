@@ -148548,7 +148548,8 @@
         "react:148144402Goal1029063undefinedtrue",
         "react:1481455612Goal460632undefinedtrue",
         "react:1481466522Goal1473580undefinedtrue",
-        "react:1481487945Goal929613undefinedfalse"
+        "react:1481487945Goal929613undefinedfalse",
+        "react:1481536667Goal0undefinedtrue"
       ],
       "goals": [
         {
@@ -148893,6 +148894,56 @@
             "assistStr": null,
             "assistProfileUrl": null
           }
+        },
+        {
+          "event_key": "react:1481536667Goal0undefinedtrue",
+          "player_id": 0,
+          "player_name": "<TBD>",
+          "assist_player_id": null,
+          "assist_player_name": "",
+          "is_home": true,
+          "minute": "67",
+          "penalty": false,
+          "own_goal": false,
+          "cancelled": false,
+          "telegram_message_id": 5800,
+          "needs_update": true,
+          "event": {
+            "reactKey": "1481536667Goal0undefinedtrue",
+            "timeStr": 67,
+            "type": "goal",
+            "time": 67,
+            "overloadTime": null,
+            "eventId": 14815366,
+            "player": {
+              "id": 0,
+              "name": "<TBD>",
+              "profileUrl": ""
+            },
+            "homeScore": 3,
+            "awayScore": 1,
+            "profileUrl": "",
+            "overloadTimeStr": false,
+            "isHome": true,
+            "ownGoal": null,
+            "goalDescription": null,
+            "goalDescriptionKey": null,
+            "suffix": null,
+            "suffixKey": null,
+            "isPenaltyShootoutEvent": false,
+            "nameStr": "<TBD>",
+            "firstName": "",
+            "lastName": "<TBD>",
+            "fullName": "<TBD>",
+            "playerId": 0,
+            "newScore": [
+              4,
+              1
+            ],
+            "penShootoutScore": null,
+            "assistStr": null,
+            "assistProfileUrl": null
+          }
         }
       ],
       "cancelled_goal_keys": [],
@@ -149186,10 +149237,46 @@
           "assistPlayerId": 759096,
           "assistKey": "assist_by",
           "assistInput": "Sebastian Grønning"
+        },
+        {
+          "reactKey": "1481536667Goal0undefinedtrue",
+          "timeStr": 67,
+          "type": "goal",
+          "time": 67,
+          "overloadTime": null,
+          "eventId": 14815366,
+          "player": {
+            "id": 0,
+            "name": "<TBD>",
+            "profileUrl": ""
+          },
+          "homeScore": 3,
+          "awayScore": 1,
+          "profileUrl": "",
+          "overloadTimeStr": false,
+          "isHome": true,
+          "ownGoal": null,
+          "goalDescription": null,
+          "goalDescriptionKey": null,
+          "suffix": null,
+          "suffixKey": null,
+          "isPenaltyShootoutEvent": false,
+          "nameStr": "<TBD>",
+          "firstName": "",
+          "lastName": "<TBD>",
+          "fullName": "<TBD>",
+          "playerId": 0,
+          "newScore": [
+            4,
+            1
+          ],
+          "penShootoutScore": null,
+          "assistStr": null,
+          "assistProfileUrl": null
         }
       ],
       "observed_score": {
-        "home": 3,
+        "home": 4,
         "away": 1
       }
     },
