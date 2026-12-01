@@ -11,51 +11,6 @@ TELEGRAM_CHANNEL = os.getenv(
     "TELEGRAMCHANNEL"
 )
 
-CHANNEL_SIGNATURE = "@Hooshball"
-
-
-def _append_text_signature(text):
-    """Add the channel handle once at the end of a text message."""
-    message = str(text or "").rstrip()
-
-    if not message:
-        return CHANNEL_SIGNATURE
-
-    if message.splitlines()[-1].strip() == CHANNEL_SIGNATURE:
-        return message
-
-    return f"{message}\n\n{CHANNEL_SIGNATURE}"
-
-
-def _append_rich_signature(rich_message):
-    """Append the channel handle once as the final rich-message paragraph."""
-    if not isinstance(rich_message, dict):
-        return rich_message
-
-    result = dict(rich_message)
-    blocks = result.get("blocks")
-
-    if not isinstance(blocks, list):
-        return result
-
-    blocks = list(blocks)
-
-    if (
-        blocks
-        and isinstance(blocks[-1], dict)
-        and str(blocks[-1].get("text", "")).strip() == CHANNEL_SIGNATURE
-    ):
-        result["blocks"] = blocks
-        return result
-
-    blocks.append({
-        "type": "paragraph",
-        "text": CHANNEL_SIGNATURE,
-    })
-    result["blocks"] = blocks
-
-    return result
-
 
 def send_telegram(text):
     if not TELEGRAM_BOT_TOKEN:
@@ -77,7 +32,7 @@ def send_telegram(text):
         url,
         data={
             "chat_id": TELEGRAM_CHANNEL,
-            "text": _append_text_signature(text),
+            "text": text,
         },
         timeout=30,
     )
@@ -125,7 +80,7 @@ def edit_telegram_message(
         data={
             "chat_id": TELEGRAM_CHANNEL,
             "message_id": int(message_id),
-            "text": _append_text_signature(text),
+            "text": text,
         },
         timeout=30,
     )
@@ -172,7 +127,7 @@ def send_rich_message(
         url,
         json={
             "chat_id": TELEGRAM_CHANNEL,
-            "rich_message": _append_rich_signature(rich_message),
+            "rich_message": rich_message,
         },
         timeout=30,
     )
@@ -220,7 +175,7 @@ def edit_rich_message(
         json={
             "chat_id": TELEGRAM_CHANNEL,
             "message_id": int(message_id),
-            "rich_message": _append_rich_signature(rich_message),
+            "rich_message": rich_message,
         },
         timeout=30,
     )
