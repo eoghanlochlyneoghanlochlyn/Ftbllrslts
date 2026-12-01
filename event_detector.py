@@ -679,29 +679,43 @@ def _same_player_strict(event_a, event_b):
     return str(a) == str(b)
 
 
+def _coerce_minute_value(value):
+    if isinstance(value, (int, float)):
+        return float(value)
+
+    if value is None:
+        return None
+
+    match = re.search(r"\\d+(?:\\.\\d+)?", str(value))
+    if not match:
+        return None
+
+    try:
+        return float(match.group(0))
+    except ValueError:
+        return None
+
+
 def _event_minute_value(event):
     if not isinstance(event, dict):
         return None
 
-    value = event.get("time")
-    if value is None:
-        value = event.get("minute")
-
-    if isinstance(value, (int, float)):
-        return float(value)
-
-    if isinstance(value, str):
-        import re
-
-        match = re.search(r"\d+(?:\.\d+)?", value)
-        if match:
-            try:
-                return float(match.group(0))
-            except ValueError:
-                return None
+    for key in (
+        "time",
+        "minute",
+        "elapsed",
+        "eventTime",
+        "timeValue",
+        "timeStr",
+        "displayTime",
+    ):
+        value = event.get(key)
+        if value is not None:
+            minute = _coerce_minute_value(value)
+            if minute is not None:
+                return minute
 
     return None
-
 
 def _time_difference(event_a, event_b):
     minute_a = _event_minute_value(event_a)
@@ -1337,18 +1351,12 @@ def _pending_tbd_goal_match(
     previous_goals,
 ):
     """
-    Fallback identity for a goal whose scorer was initially unknown.
+    Match a rebuilt scorer event to one previously posted TBD goal.
 
-    FotMob normally keeps the same reactKey when it enriches an event, but
-    the live feed can also replace/rebuild the event. In that case the event
-    key may change. We only bridge that gap when the evidence is unique:
-    - stored goal is still waiting for an update;
-    - both events belong to the same team;
-    - the goal minute matches;
-    - a known player id never conflicts;
-    - exactly one pending goal is a candidate.
-
-    If more than one candidate exists, we deliberately do not guess.
+    FotMob may rebuild an event with a new reactKey and may omit a team or
+    clock field from one representation. Use the persisted goal fields as
+    fallbacks, allow a one-minute clock tolerance, and still require one
+    unambiguous candidate. Conflicting team/player IDs always reject a match.
     """
     if not isinstance(event, dict):
         return None
@@ -1366,9 +1374,12 @@ def _pending_tbd_goal_match(
         return None
 
     new_team = get_event_team(event)
-    new_minute = get_event_time(event)
+    new_minute = _event_minute_value(event)
+    if new_minute is None:
+        new_minute = _coerce_minute_value(get_goal_minute(event))
 
-    if new_team is None or new_minute is None:
+    # At least one independent identity signal is required.
+    if new_team is None and new_minute is None:
         return None
 
     candidates = []
@@ -1394,15 +1405,42 @@ def _pending_tbd_goal_match(
             continue
 
         old_team = get_event_team(old_event)
-        old_minute = get_event_time(old_event)
+        if old_team is None:
+            old_team = stored_goal.get("is_home")
 
-        if old_team is None or old_minute is None:
+        old_minute = _event_minute_value(old_event)
+        if old_minute is None:
+            old_minute = _coerce_minute_value(stored_goal.get("minute"))
+
+        # Never connect events when both team identities are known and differ.
+        if (
+            old_team is not None
+            and new_team is not None
+            and old_team != new_team
+        ):
             continue
 
-        if old_team != new_team or old_minute != new_minute:
+        # A known minute pair must be close; tolerate small feed rounding.
+        minute_match = False
+        if old_minute is not None and new_minute is not None:
+            if abs(old_minute - new_minute) > 1:
+                continue
+            minute_match = True
+
+        team_match = (
+            old_team is not None
+            and new_team is not None
+            and old_team == new_team
+        )
+
+        # At least one identity signal must agree.
+        if not team_match and not minute_match:
             continue
 
         old_player_id = stored_goal.get("player_id")
+        if old_player_id is None:
+            old_player_id = get_event_player_id(old_event)
+
         if old_player_id is not None and new_player_id is not None:
             if str(old_player_id) != str(new_player_id):
                 continue
@@ -1413,7 +1451,6 @@ def _pending_tbd_goal_match(
         return None
 
     return candidates[0]
-
 
 def detect_updated_goals(
     match_state,
