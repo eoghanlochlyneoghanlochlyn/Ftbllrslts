@@ -45,7 +45,7 @@ from formatter import (
 )
 
 from telegram_sender import (
-    edit_rich_message,
+    edit_telegram_message,
     send_long_message,
     send_rich_message,
     send_telegram,
@@ -428,107 +428,68 @@ def process_updated_goal(
     if existing_goal is None:
         return False
 
-    old_player_name = (
-        existing_goal.get(
-            "player_name"
-        )
+    old_player_name = existing_goal.get(
+        "player_name"
     )
-
-    new_player_name = (
-        goal_info.get(
-            "player_name"
-        )
+    new_player_name = goal_info.get(
+        "player_name"
     )
 
     print()
     print(
         "[GOAL UPDATE]"
     )
-
     print(
         "Goal key:",
         goal_key,
     )
-
     print(
         "Old player:",
         old_player_name,
     )
-
     print(
         "New player:",
         new_player_name,
     )
-
-    # -----------------------------------------------------
-    # merge اطلاعات جدید داخل state
-    # -----------------------------------------------------
-
-    add_goal(
-        match_state,
-        goal_info,
-    )
-
-    existing_goal = find_goal(
-        match_state,
-        goal_key,
-    )
-
-    if existing_goal is None:
-        return False
 
     message_id = existing_goal.get(
         "telegram_message_id"
     )
 
     if message_id is None:
-
         print(
             "[GOAL UPDATE] "
             "No previous Telegram message_id."
         )
-
         return False
 
-    needs_update = bool(
-        existing_goal.get(
-            "needs_update",
-            False,
-        )
-    )
-
-    if not needs_update:
+    if not bool(existing_goal.get("needs_update", False)):
         return False
 
     score = get_current_score(
         match_state
     )
 
-    rich_message = build_goal_message(
+    updated_message = build_goal_message(
         snapshot,
         event,
         score,
     )
 
-    if not rich_message:
+    if not updated_message:
         return False
 
-    rich_message_payload = {
-        "markdown": rich_message,
-    }
-
     try:
-
         telegram_started_at = time.monotonic()
 
         print(
             "[GOAL UPDATE] "
-            "Editing Telegram message..."
+            "Editing previous Telegram text message..."
         )
 
-        response = edit_rich_message(
+        response = edit_telegram_message(
             message_id,
-            rich_message_payload,
+            updated_message,
         )
 
         telegram_finished_at = time.monotonic()
@@ -539,25 +500,23 @@ def process_updated_goal(
             f"{telegram_finished_at - telegram_started_at:.2f}s",
         )
 
-        if not isinstance(
-            response,
-            dict,
-        ):
+        if not isinstance(response, dict) or response.get("ok") is not True:
             return False
 
-        if response.get(
-            "ok"
-        ) is not True:
-            return False
+        # Persist the enriched event only after Telegram confirms the edit.
+        # This leaves the TBD goal pending for retry if the edit fails.
+        add_goal(
+            match_state,
+            goal_info,
+        )
 
         mark_goal_update_complete(
             match_state,
             goal_key,
         )
 
-        # If FotMob rebuilt the goal event and assigned a new reactKey,
-        # remember that key after the Telegram edit succeeds so the rebuilt
-        # event is not treated as a new event on the next poll.
+        # FotMob may rebuild the goal with a different reactKey. Remember
+        # that new identity only after the original Telegram post was edited.
         new_event_key = goal_info.get(
             "_new_event_key"
         )
@@ -572,7 +531,6 @@ def process_updated_goal(
             "[GOAL UPDATE] "
             "Previous Telegram message edited."
         )
-
         print(
             "[GOAL UPDATE] "
             "message_id:",
@@ -582,14 +540,11 @@ def process_updated_goal(
         return True
 
     except Exception as error:
-
         print(
             "[GOAL UPDATE] "
             f"Telegram edit failed: {error}"
         )
-
         return False
-
 
 # =========================================================
 # پردازش eventهای زنده
@@ -1497,27 +1452,9 @@ def process_match(
                 "Sending final lineup/performance message."
             )
 
-            final_score = get_current_score(
-                match_state
-            )
-
-            if (
-                final_score.get(
-                    "home",
-                    0,
-                ) == 0
-                and final_score.get(
-                    "away",
-                    0,
-                ) == 0
-                and snapshot.get(
-                    "score"
-                )
-            ):
-
-                final_score = snapshot.get(
-                    "score"
-                )
+            # Both final posts must display the same FotMob score.
+            # The lineup post reads snapshot["score"] directly.
+            final_score = snapshot.get("score")
 
             # -------------------------------------------------
             # پیام اول
