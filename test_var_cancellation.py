@@ -617,5 +617,57 @@ class VarCancellationTests(unittest.TestCase):
         self.assertEqual(result, [])
 
 
+    def test_18_tbd_fallback_uses_stored_minute_when_old_event_has_no_time(self):
+        from event_detector import detect_state_changes
+
+        original = fotmob_goal(
+            minute=None,
+            is_home=True,
+            player_id=None,
+            player_name="TBD",
+            react_key="goal-without-clock",
+        )
+        state = {
+            "event_keys": ["react:goal-without-clock"],
+            "goals": [
+                {
+                    "event_key": "react:goal-without-clock",
+                    "player_id": None,
+                    "player_name": "TBD",
+                    "is_home": True,
+                    "minute": "25",
+                    "telegram_message_id": 700,
+                    "needs_update": True,
+                    "cancelled": False,
+                    "event": original,
+                }
+            ],
+        }
+        enriched = fotmob_goal(
+            minute=25,
+            is_home=True,
+            player_id=7777,
+            player_name="Real Scorer",
+            react_key="goal-rebuilt-with-clock",
+        )
+
+        changes = detect_state_changes(
+            state,
+            [enriched],
+        )
+
+        self.assertEqual(changes["goals"], [])
+        self.assertEqual(len(changes["updated_goals"]), 1)
+        self.assertEqual(
+            changes["updated_goals"][0]["event_key"],
+            "react:goal-without-clock",
+        )
+        self.assertEqual(
+            changes["updated_goals"][0]["_new_event_key"],
+            "react:goal-rebuilt-with-clock",
+        )
+        self.assertEqual(changes["events"], [])
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
