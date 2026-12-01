@@ -5,5 +5,19 @@
     "enabled": true,
     "auto": true,
     "start": "2026-11-30T19:45:00+00:00"
+  },
+  {
+    "id": "6545819",
+    "url": "https://www.fotmob.com/match/6545819",
+    "enabled": true,
+    "auto": true,
+    "start": "2026-12-01T19:45:00+00:00"
+  },
+  {
+    "id": "6003675",
+    "url": "https://www.fotmob.com/match/6003675",
+    "enabled": true,
+    "auto": true,
+    "start": "2026-12-01T20:00:00+00:00"
   }
 ]
