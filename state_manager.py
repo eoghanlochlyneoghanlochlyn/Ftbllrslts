@@ -478,6 +478,8 @@ def _is_missing_player_name(
         "tbd",
         "unknown",
         "unknown player",
+        "player unknown",
+        "بازیکن نامشخص",
     )
 
 
