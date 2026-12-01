@@ -149161,16 +149161,16 @@
             "blockedX": null,
             "blockedY": null,
             "goalCrossedY": 36.51625,
-            "goalCrossedZ": 0.3659999982,
-            "expectedGoals": 0.0752,
-            "expectedGoalsOnTarget": 0.3447,
+            "goalCrossedZ": 0.4879999976,
+            "expectedGoals": 0.11607962101697922,
+            "expectedGoalsOnTarget": 0.5443723797798157,
             "shotType": "RightFoot",
             "situation": "RegularPlay",
             "period": "FirstHalf",
             "isOwnGoal": false,
             "onGoalShot": {
               "x": 0.33432539682539697,
-              "y": 0.09682539634920634,
+              "y": 0.12910052846560846,
               "zoomRatio": 1
             },
             "isSavedOffLine": false,
@@ -149181,8 +149181,11 @@
             "fullName": "Kevin Sessa",
             "teamColor": "#0060B0"
           },
-          "assistStr": null,
-          "assistProfileUrl": null
+          "assistStr": "assist by Sebastian Grønning",
+          "assistProfileUrl": "/players/759096/sebastian-gronning",
+          "assistPlayerId": 759096,
+          "assistKey": "assist_by",
+          "assistInput": "Sebastian Grønning"
         }
       ],
       "observed_score": {
