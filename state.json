@@ -148546,7 +148546,8 @@
       "finished_sent": false,
       "event_keys": [
         "react:148144402Goal1029063undefinedtrue",
-        "react:1481455612Goal460632undefinedtrue"
+        "react:1481455612Goal460632undefinedtrue",
+        "react:1481466522Goal1473580undefinedtrue"
       ],
       "goals": [
         {
@@ -148718,6 +148719,94 @@
             "assistStr": null,
             "assistProfileUrl": null
           }
+        },
+        {
+          "event_key": "react:1481466522Goal1473580undefinedtrue",
+          "player_id": 1473580,
+          "player_name": "Aleksandar Pavlović",
+          "assist_player_id": 460632,
+          "assist_player_name": "",
+          "is_home": true,
+          "minute": "22",
+          "penalty": false,
+          "own_goal": false,
+          "cancelled": false,
+          "telegram_message_id": 5797,
+          "needs_update": false,
+          "event": {
+            "reactKey": "1481466522Goal1473580undefinedtrue",
+            "timeStr": 22,
+            "type": "goal",
+            "time": 22,
+            "overloadTime": null,
+            "eventId": 14814665,
+            "player": {
+              "id": 1473580,
+              "name": "Aleksandar Pavlović",
+              "profileUrl": "/players/1473580/aleksandar-pavlovic"
+            },
+            "homeScore": 2,
+            "awayScore": 0,
+            "profileUrl": "/players/1473580/aleksandar-pavlovic",
+            "overloadTimeStr": false,
+            "isHome": true,
+            "ownGoal": null,
+            "goalDescription": null,
+            "goalDescriptionKey": null,
+            "suffix": null,
+            "suffixKey": null,
+            "isPenaltyShootoutEvent": false,
+            "nameStr": "Aleksandar Pavlović",
+            "firstName": "Aleksandar",
+            "lastName": "Pavlović",
+            "fullName": "Aleksandar Pavlović",
+            "playerId": 1473580,
+            "newScore": [
+              3,
+              0
+            ],
+            "penShootoutScore": null,
+            "shotmapEvent": {
+              "id": 3004313169,
+              "eventType": "Goal",
+              "teamId": 9823,
+              "playerId": 1473580,
+              "playerName": "Aleksandar Pavlović",
+              "x": 91.5,
+              "y": 21.3368152901,
+              "min": 22,
+              "minAdded": null,
+              "isBlocked": false,
+              "isOnTarget": true,
+              "blockedX": null,
+              "blockedY": null,
+              "goalCrossedY": 33.77125,
+              "goalCrossedZ": 0.1219999994,
+              "expectedGoals": 0.2105066180229187,
+              "expectedGoalsOnTarget": 0.14885294437408447,
+              "shotType": "RightFoot",
+              "situation": "RegularPlay",
+              "period": "FirstHalf",
+              "isOwnGoal": false,
+              "onGoalShot": {
+                "x": 1.0605158730158726,
+                "y": 0.032275132116402115,
+                "zoomRatio": 1
+              },
+              "isSavedOffLine": false,
+              "isFromInsideBox": true,
+              "keeperId": 434259,
+              "firstName": "Aleksandar",
+              "lastName": "Pavlović",
+              "fullName": "Aleksandar Pavlović",
+              "teamColor": "#C60428"
+            },
+            "assistStr": "assist by Joshua Kimmich",
+            "assistProfileUrl": "/players/460632/joshua-kimmich",
+            "assistPlayerId": 460632,
+            "assistKey": "assist_by",
+            "assistInput": "Joshua Kimmich"
+          }
         }
       ],
       "cancelled_goal_keys": [],
@@ -148863,10 +148952,84 @@
           },
           "assistStr": null,
           "assistProfileUrl": null
+        },
+        {
+          "reactKey": "1481466522Goal1473580undefinedtrue",
+          "timeStr": 22,
+          "type": "goal",
+          "time": 22,
+          "overloadTime": null,
+          "eventId": 14814665,
+          "player": {
+            "id": 1473580,
+            "name": "Aleksandar Pavlović",
+            "profileUrl": "/players/1473580/aleksandar-pavlovic"
+          },
+          "homeScore": 2,
+          "awayScore": 0,
+          "profileUrl": "/players/1473580/aleksandar-pavlovic",
+          "overloadTimeStr": false,
+          "isHome": true,
+          "ownGoal": null,
+          "goalDescription": null,
+          "goalDescriptionKey": null,
+          "suffix": null,
+          "suffixKey": null,
+          "isPenaltyShootoutEvent": false,
+          "nameStr": "Aleksandar Pavlović",
+          "firstName": "Aleksandar",
+          "lastName": "Pavlović",
+          "fullName": "Aleksandar Pavlović",
+          "playerId": 1473580,
+          "newScore": [
+            3,
+            0
+          ],
+          "penShootoutScore": null,
+          "shotmapEvent": {
+            "id": 3004313169,
+            "eventType": "Goal",
+            "teamId": 9823,
+            "playerId": 1473580,
+            "playerName": "Aleksandar Pavlović",
+            "x": 91.5,
+            "y": 21.3368152901,
+            "min": 22,
+            "minAdded": null,
+            "isBlocked": false,
+            "isOnTarget": true,
+            "blockedX": null,
+            "blockedY": null,
+            "goalCrossedY": 33.77125,
+            "goalCrossedZ": 0.1219999994,
+            "expectedGoals": 0.2105066180229187,
+            "expectedGoalsOnTarget": 0.14885294437408447,
+            "shotType": "RightFoot",
+            "situation": "RegularPlay",
+            "period": "FirstHalf",
+            "isOwnGoal": false,
+            "onGoalShot": {
+              "x": 1.0605158730158726,
+              "y": 0.032275132116402115,
+              "zoomRatio": 1
+            },
+            "isSavedOffLine": false,
+            "isFromInsideBox": true,
+            "keeperId": 434259,
+            "firstName": "Aleksandar",
+            "lastName": "Pavlović",
+            "fullName": "Aleksandar Pavlović",
+            "teamColor": "#C60428"
+          },
+          "assistStr": "assist by Joshua Kimmich",
+          "assistProfileUrl": "/players/460632/joshua-kimmich",
+          "assistPlayerId": 460632,
+          "assistKey": "assist_by",
+          "assistInput": "Joshua Kimmich"
         }
       ],
       "observed_score": {
-        "home": 2,
+        "home": 3,
         "away": 0
       }
     },
