@@ -148842,8 +148842,8 @@
             "blockedY": null,
             "goalCrossedY": 36.5925,
             "goalCrossedZ": 0.40452631380000004,
-            "expectedGoals": 0.00668764766305685,
-            "expectedGoalsOnTarget": 0.03316042572259903,
+            "expectedGoals": 0.021,
+            "expectedGoalsOnTarget": 0.0671,
             "shotType": "RightFoot",
             "situation": "FromCorner",
             "period": "FirstHalf",
@@ -148866,7 +148866,7 @@
         }
       ],
       "observed_score": {
-        "home": 1,
+        "home": 2,
         "away": 0
       }
     },
