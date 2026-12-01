@@ -148547,7 +148547,8 @@
       "event_keys": [
         "react:148144402Goal1029063undefinedtrue",
         "react:1481455612Goal460632undefinedtrue",
-        "react:1481466522Goal1473580undefinedtrue"
+        "react:1481466522Goal1473580undefinedtrue",
+        "react:1481487945Goal929613undefinedfalse"
       ],
       "goals": [
         {
@@ -148807,6 +148808,91 @@
             "assistKey": "assist_by",
             "assistInput": "Joshua Kimmich"
           }
+        },
+        {
+          "event_key": "react:1481487945Goal929613undefinedfalse",
+          "player_id": 929613,
+          "player_name": "Kevin Sessa",
+          "assist_player_id": null,
+          "assist_player_name": "",
+          "is_home": false,
+          "minute": "45",
+          "penalty": false,
+          "own_goal": false,
+          "cancelled": false,
+          "telegram_message_id": 5798,
+          "needs_update": false,
+          "event": {
+            "reactKey": "1481487945Goal929613undefinedfalse",
+            "timeStr": 45,
+            "type": "goal",
+            "time": 45,
+            "overloadTime": null,
+            "eventId": 14814879,
+            "player": {
+              "id": 929613,
+              "name": "Kevin Sessa",
+              "profileUrl": "/players/929613/kevin-sessa"
+            },
+            "homeScore": 3,
+            "awayScore": 0,
+            "profileUrl": "/players/929613/kevin-sessa",
+            "overloadTimeStr": false,
+            "isHome": false,
+            "ownGoal": null,
+            "goalDescription": null,
+            "goalDescriptionKey": null,
+            "suffix": null,
+            "suffixKey": null,
+            "isPenaltyShootoutEvent": false,
+            "nameStr": "Kevin Sessa",
+            "firstName": "Kevin",
+            "lastName": "Sessa",
+            "fullName": "Kevin Sessa",
+            "playerId": 929613,
+            "newScore": [
+              3,
+              1
+            ],
+            "penShootoutScore": null,
+            "shotmapEvent": {
+              "id": 3004346927,
+              "eventType": "Goal",
+              "teamId": 8177,
+              "playerId": 929613,
+              "playerName": "Kevin Sessa",
+              "x": 93.6,
+              "y": 26.942142857,
+              "min": 45,
+              "minAdded": 0,
+              "isBlocked": false,
+              "isOnTarget": true,
+              "blockedX": null,
+              "blockedY": null,
+              "goalCrossedY": 36.51625,
+              "goalCrossedZ": 0.3659999982,
+              "expectedGoals": 0.0752,
+              "expectedGoalsOnTarget": 0.3447,
+              "shotType": "RightFoot",
+              "situation": "RegularPlay",
+              "period": "FirstHalf",
+              "isOwnGoal": false,
+              "onGoalShot": {
+                "x": 0.33432539682539697,
+                "y": 0.09682539634920634,
+                "zoomRatio": 1
+              },
+              "isSavedOffLine": false,
+              "isFromInsideBox": true,
+              "keeperId": 1285872,
+              "firstName": "Kevin",
+              "lastName": "Sessa",
+              "fullName": "Kevin Sessa",
+              "teamColor": "#0060B0"
+            },
+            "assistStr": null,
+            "assistProfileUrl": null
+          }
         }
       ],
       "cancelled_goal_keys": [],
@@ -149026,11 +149112,82 @@
           "assistPlayerId": 460632,
           "assistKey": "assist_by",
           "assistInput": "Joshua Kimmich"
+        },
+        {
+          "reactKey": "1481487945Goal929613undefinedfalse",
+          "timeStr": 45,
+          "type": "goal",
+          "time": 45,
+          "overloadTime": null,
+          "eventId": 14814879,
+          "player": {
+            "id": 929613,
+            "name": "Kevin Sessa",
+            "profileUrl": "/players/929613/kevin-sessa"
+          },
+          "homeScore": 3,
+          "awayScore": 0,
+          "profileUrl": "/players/929613/kevin-sessa",
+          "overloadTimeStr": false,
+          "isHome": false,
+          "ownGoal": null,
+          "goalDescription": null,
+          "goalDescriptionKey": null,
+          "suffix": null,
+          "suffixKey": null,
+          "isPenaltyShootoutEvent": false,
+          "nameStr": "Kevin Sessa",
+          "firstName": "Kevin",
+          "lastName": "Sessa",
+          "fullName": "Kevin Sessa",
+          "playerId": 929613,
+          "newScore": [
+            3,
+            1
+          ],
+          "penShootoutScore": null,
+          "shotmapEvent": {
+            "id": 3004346927,
+            "eventType": "Goal",
+            "teamId": 8177,
+            "playerId": 929613,
+            "playerName": "Kevin Sessa",
+            "x": 93.6,
+            "y": 26.942142857,
+            "min": 45,
+            "minAdded": 0,
+            "isBlocked": false,
+            "isOnTarget": true,
+            "blockedX": null,
+            "blockedY": null,
+            "goalCrossedY": 36.51625,
+            "goalCrossedZ": 0.3659999982,
+            "expectedGoals": 0.0752,
+            "expectedGoalsOnTarget": 0.3447,
+            "shotType": "RightFoot",
+            "situation": "RegularPlay",
+            "period": "FirstHalf",
+            "isOwnGoal": false,
+            "onGoalShot": {
+              "x": 0.33432539682539697,
+              "y": 0.09682539634920634,
+              "zoomRatio": 1
+            },
+            "isSavedOffLine": false,
+            "isFromInsideBox": true,
+            "keeperId": 1285872,
+            "firstName": "Kevin",
+            "lastName": "Sessa",
+            "fullName": "Kevin Sessa",
+            "teamColor": "#0060B0"
+          },
+          "assistStr": null,
+          "assistProfileUrl": null
         }
       ],
       "observed_score": {
         "home": 3,
-        "away": 0
+        "away": 1
       }
     },
     "6003675": {
